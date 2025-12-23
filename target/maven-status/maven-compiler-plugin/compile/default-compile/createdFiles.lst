@@ -3,5 +3,7 @@ com/tictactoe/model/WinTracker.class
 com/tictactoe/model/Player.class
 com/tictactoe/controller/GameController.class
 com/tictactoe/model/Game.class
+com/tictactoe/config/CorsConfig$1.class
+com/tictactoe/config/CorsConfig.class
 com/tictactoe/model/GameStatus.class
 com/tictactoe/TicTacToeApplication.class
